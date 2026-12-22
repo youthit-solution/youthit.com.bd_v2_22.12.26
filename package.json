@@ -1,0 +1,39 @@
+{
+  "name": "youthit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@nuxtjs/axios": "^5.13.6",
+    "@nuxtjs/toast": "^3.3.1",
+    "@vuesimple/vs-pagination": "^1.4.11",
+    "awesome-vue-star-rating": "^1.0.9",
+    "core-js": "^3.19.3",
+    "multi-range-slider-vue": "^1.1.4",
+    "nuxt": "^2.15.8",
+    "nuxt-seo": "^1.6.1",
+    "skeleton-loader-vue": "^1.0.10",
+    "v-owl-carousel": "^1.0.8",
+    "v-smooth-scroll": "^2.0.0-beta.2",
+    "vform": "^2.1.2",
+    "vue": "^2.6.14",
+    "vue-fb-customer-chat": "^0.2.2",
+    "vue-fixed-header": "^3.2.15",
+    "vue-hooks-form": "^0.3.0",
+    "vue-html-to-paper": "^1.4.4",
+    "vue-light-gallery": "^1.0.1",
+    "vue-server-renderer": "^2.6.14",
+    "vue-social-sharing": "^3.0.9",
+    "vue-template-compiler": "^2.6.14",
+    "vuex-persist": "^3.1.3",
+    "webpack": "^4.46.0"
+  },
+  "devDependencies": {
+    "@nuxtclub/feathericons": "^1.0.0"
+  }
+}
